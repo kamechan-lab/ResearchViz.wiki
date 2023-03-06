@@ -21,3 +21,5 @@ x軸、y軸の範囲や主目盛り、補助目盛等も全てキーボード操
 <img src="https://user-images.githubusercontent.com/127114095/223243856-7a7ee764-aab9-46f6-832f-765c59ff7f37.png" width="440px">
 
 
+<img src="https://user-images.githubusercontent.com/127114095/223244372-2a3db56e-5911-4e4e-b445-5c7cfc60e185.png" width="440px">
+
